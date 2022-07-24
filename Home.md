@@ -2,7 +2,7 @@ Welcome to the Bioinformatics_journey wiki!
 ## Assignment 1: Molecular biology concepts
 ### 1. What is DNA?
 DNA, (deoxyribonucleic acid), is a group of molecules in organisms that is responsible for carrying  the hereditary materials or the genetic instructions from parents to offspring for the development and function of an organism. Its is mostly located in the cell nucleus (where it is called nuclear DNA), but a small amount of DNA is located in the mitochondria (where it is called mitochondrial DNA). The information in DNA is stored as a code made up of four chemical bases: adenine (A), guanine (G), cytosine (C), and thymine (T). Each base is  also attached to a sugar molecule and a phosphate molecule. Together, a base, sugar, and phosphate are called a nucleotide.  
-
+****
 ### 2. Structure of DNA 
 Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
 
@@ -15,7 +15,7 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 ![Screenshot (14)](https://user-images.githubusercontent.com/108945568/180640358-ed7ee589-4f77-467c-8388-19fad31896d6.png)
 
 ![Screenshot (26)](https://user-images.githubusercontent.com/108945568/180649021-6bf63159-cb61-4995-adc7-d184536b546b.png)
-
+****
 ### 3. Differences between DNA and RNA
 ||DNA (Deoxyribonucleic acid) | RNA (Ribonucleic acid)
 |--|---|---|
@@ -25,7 +25,8 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 |4. Function | The function of DNA is the transmission of genetic information. It acts as a medium for long-term storage. | RNA is critical for the transmission of the genetic code that is necessary for protein creation from the nucleus to the ribosome. |
 |5. Predominant Structure | DNA is a double-stranded molecule that has a long chain of nucleotides. | RNA is a single-stranded molecule which has a shorter chain of nucleotides.|
 |6. Propagation | DNA replicates on its own, it is self-replicating. | RNA does not replicate on its own. It is synthesized from DNA when required. |
-|7. Nitrogenous Bases and Pairing | The base pairing is a follows: G-C (Guanine pairs with Cytosine) A-T (Adenine pairs with Thymine) | The base pairing is as follows: G-C (Guanine pairs with Cytosine) A-U (Adenine pairs with Uracil).| 
+|7. Nitrogenous Bases and Pairing | The base pairing is a follows: G-C (Guanine pairs with Cytosine) A-T (Adenine pairs with Thymine) | The base pairing is as follows: G-C (Guanine pairs with Cytosine) A-U (Adenine pairs with Uracil).|
+*** 
 ### 4. Amino acids in a table format
 | Amino acid | Abbreviation | Single letter abbreviation |
 | --- | --- | --- |
@@ -56,7 +57,7 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 | Any amino acis | Xaa | X |
 | Leucine or Isoleucine | Xle | J |
 | Termination codon | TERM | | 
-
+***
 ### 5. Central dogma of molecular biology
 The central dogma of molecular biology illustrates the flow of genetic information in cells, the DNA replication, and coding for the RNA through the transcription process and further RNA codes for the proteins by translation. 
 #### Central Dogma Steps
@@ -117,12 +118,12 @@ The mRNA enters the smaller subunit which is then held by the tRNA molecules of 
 Genetic code contains the information of the protein manufactured from RNA. There are basically three nucleotides and four nitrogenous bases, which collectively form a triplet codon that codes for one amino acid 
 
 Therefore, the number of possible amino acids range to 4*4*4= 64 amino acids. There are 20 naturally existing amino acids. The genetic code degenerates since it is one of its properties according to which a few amino acids are coded by more than one codon thus causing them to degenerate.
-
+****
 ### 6. What are mutations
 Mutations are changes in the DNA sequence of an organism / induced misspelling of the DNA sequence. 
 
 Mutations can result from errors in DNA replication during cell division, exposure to mutagens or a viral infection.
-
+***
 ### 7. Different types of mutations
 
 (i) Deletion
@@ -157,7 +158,7 @@ The copies of a pair of a locus is increased.
 (viii) Expanding trinucleotide repeat 
 
 The normal number of repeated trinucleotide sequence is expanded.
-
+***
  ### 8. Concept of open reading frames
 
 A reading frame is a sequence of nucleotide triplets that are read as codons specifying amino acids; a single strand of DNA sequence has three possible reading frames.

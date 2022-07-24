@@ -5,6 +5,7 @@ DNA, (deoxyribonucleic acid), is a group of molecules in organisms that is respo
 
 ### 2. Structure of DNA 
 Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
+
 The DNA molecules are are extremely long and hence without the packaging , they cannot fit into cells. Thus, DNA is tightly coiled to produce formations referred to as chromosomes, (where each chromosome has a single DNA molecule.
 Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
 
@@ -66,26 +67,45 @@ The DNA strand that synthesizes the RNA is called the template strand and the ot
 As it approaches the terminator sequence, it terminates and releases the newly synthesized RNA strand. The newly released RNA strand further undergoes post-transcriptional modifications.
 ##### Stages of Transcription
 a) Initiation
+
 RNA polymerase attaches to the DNA molecule and moves along the DNA strand until it recognizes a promoter sequence. These are known as the transcription start sites. 
 The DNA double helix the unwinds exposing all the bases on each of the DNA strands. This acts as a template for a new mRNA strand.
+
 b) Elongation
+
 Ribonucleotides are added to the template strand that enables the mRNA growth.
+
 c) Termination
+
 RNA polymerase encounters a terminator sequence and the transcription stops. RNA polymerase the releases the DNA template.
+
 ##### RNA Processing
 The transcribed RNA is known as the pre-mRNA. it is processed further to convert it into a mature RNA in the following steps;
+
 a) Capping
+
 A methylated guanine cap is added to protect the mRNA. It involves;
+
         * Addition of methylated guanine
+
         * It occurs at 5' end of the mRNA transcript
+
         * It protects the mRNA from degradation
+
 b) Polyadenylation
+
 The poly-A tail also protects the mRNA from degradation. It involves:
+
        * The endonucleases cleave the mRNA at a specific sequence.
+
        * The enzyme polyA polymerase facilitates the addition of several adenine nucleotides.
+
 c) Splicing 
+
        * The non-coding sequences, i.e, the introns are removed by spliceosome excision.
+
        * The coding sequences or the exons join together by ligation.
+
 Thus several proteins can be made from a single pre-mRNA. A mature mRNA is obtained at the end of the transcription.
  
 ##### 2. Translation
@@ -105,29 +125,38 @@ Mutations are changes in the DNA sequence of an organism / induced misspelling o
 Mutations can result from errors in DNA replication during cell division, exposure to mutagens or a viral infection.
 
 ### 7. Different types of mutations
+
 (i) Deletion
+
 One or more nucleotides is skipped during replication or otherwise excised resulting to a frameshift. This mutation is linked to human disease such as Cystic fibrosis
 It can happen in form of a chromosomal mutation whereby a region of a chromosome is lost, resulting to an absence of all genes in that region.
 
 (ii) Duplication
+
 In this type of mutation, a region of a chromosome is repeated, resulting to an increase in dosage from the genes in that region. This is linked to some cancer diseases in human.
+
 
 (iii) Insertion
 In this type of mutation, one or more nucleotides are inserted into replicating DNA, often resulting in a frameshift.
 
 (iv) Substitution
+
 In this type of Mutation, one base is incorrectly added during replication and replaces the pair in the corresponding position on the complementary strand. This mutations is linked to Sickle-cell anemia in human.
 
 (v) Inversion
+
 In this type of mutation, one region of a chromosome is flipped and reinserted.
 
 (vi) Translocation 
+
 In this type of mutation, a region from one chromosome is attached to another chromosome.
 
 (vii) Gene amplification 
+
 The copies of a pair of a locus is increased.
 
 (viii) Expanding trinucleotide repeat 
+
 The normal number of repeated trinucleotide sequence is expanded.
 
  ### 8. Concept of open reading frames

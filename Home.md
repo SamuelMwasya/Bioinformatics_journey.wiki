@@ -126,3 +126,9 @@ The copies of a pair of a locus is increased.
 
 (viii) Expanding trinucleotide repeat 
 The normal number of repeated trinucleotide sequence is expanded.
+
+ ### 8. Concept of open reading frames
+
+A reading frame is a sequence of nucleotide triplets that are read as codons specifying amino acids; a single strand of DNA sequence has three possible reading frames.
+
+Open reading frames are portions of an organism's genome which contains a sequence of bases that could potentially encode a protein. An open reading frame contains no stop codons and if it exist especially a long one, is usually a good indication of the presence of a gene in the surrounding sequence. 

@@ -7,11 +7,14 @@ DNA, (deoxyribonucleic acid), is a group of molecules in organisms that is respo
 Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
 The DNA molecules are are extremely long and hence without the packaging , they cannot fit into cells. Thus, DNA is tightly coiled to produce formations referred to as chromosomes, (where each chromosome has a single DNA molecule.
 Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
+
+![Screenshot (27)](https://user-images.githubusercontent.com/108945568/180649282-005e6178-0ea7-4773-8aa3-9dd0a4644832.png)
 ![Screenshot (15)](https://user-images.githubusercontent.com/108945568/180640353-d8f59c2b-1549-4d95-a1dd-a49dee12aeeb.png)
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/108945568/180640358-ed7ee589-4f77-467c-8388-19fad31896d6.png)
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/108945568/180640247-f2880a93-9617-44ca-a807-fef75dd6265f.png)
+![Screenshot (26)](https://user-images.githubusercontent.com/108945568/180649021-6bf63159-cb61-4995-adc7-d184536b546b.png)
 
 ### 3. Differences between DNA and RNA
 ||DNA (Deoxyribonucleic acid) | RNA (Ribonucleic acid)

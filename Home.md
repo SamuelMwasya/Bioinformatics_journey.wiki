@@ -6,3 +6,11 @@ DNA, (deoxyribonucleic acid), is a group of molecules organisms that is responsi
 ### Structure of DNA 
 Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
 Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
+![Screenshot (15)](https://user-images.githubusercontent.com/108945568/180640353-d8f59c2b-1549-4d95-a1dd-a49dee12aeeb.png)
+
+![Screenshot (14)](https://user-images.githubusercontent.com/108945568/180640358-ed7ee589-4f77-467c-8388-19fad31896d6.png)
+
+![Screenshot (13)](https://user-images.githubusercontent.com/108945568/180640247-f2880a93-9617-44ca-a807-fef75dd6265f.png)
+
+##
+

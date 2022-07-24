@@ -78,11 +78,22 @@ A methylated guanine cap is added to protect the mRNA. It involves;
         * It protects the mRNA from degradation
 b) Polyadenylation
 The poly-A tail also protects the mRNA from degradation. It involves:
-       * The endonucleasees cleave the mRNA at a specific sequence.
+       * The endonucleases cleave the mRNA at a specific sequence.
        * The enzyme polyA polymerase facilitates the addition of several adenine nucleotides.
 c) Splicing 
        * The non-coding sequences, i.e, the introns are removed by spliceosome excision.
        * The coding sequences or the exons join together by ligation.
 Thus several proteins can be made from a single pre-mRNA. A mature mRNA is obtained at the end of the transcription.
  
+##### 2. Translation
+In this process the RNA codes for specific proteins. It is an active process which requires energy and this energy is provided by charged tRNA molecules.
+Ribosomes initiates the translation process. The ribosomes consists of a larger subunit and a smaller subunit. The larger subunit, in turn consists of two tRNA molecules placed close enough so that peptide bond can be formed at the expense of enough energy.
 
+The mRNA enters the smaller subunit which is then held by the tRNA molecules of the complementary codon present in the larger subunit. Thus, two codons are held by two tRNA molecules placed close to each other and a peptide bond is formed between them. As this process repeats, long polypeptide chains of amino acids are synthesized.
+
+##### Genetic code
+Genetic code contains the information of the protein manufactured from RNA. There are basically three nucleotides and four nitrogenous bases, which collectively form a triplet codon that codes for one amino acid 
+
+Therefore, the number of possible amino acids range to 4*4*4= 64 amino acids. There are 20 naturally existing amino acids. The genetic code degenerates since it is one of its properties according to which a few amino acids are coded by more than one codon thus causing them to degenerate.
+
+### 6. What are mutations

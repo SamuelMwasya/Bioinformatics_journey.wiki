@@ -53,3 +53,12 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 | Any amino acis | Xaa | X |
 | Leucine or Isoleucine | Xle | J |
 | Termination codon | TERM | | 
+
+### 5. Central dogma of molecular biology
+The central dogma of molecular biology illustrates the flow of genetic information in cells, the DNA replication, and coding for the RNA through the transcription process and further RNA codes for the proteins by translation. 
+#### Central Dogma Steps
+##### 1. Transcription
+This is the first step of gene expression that involves the formation of RNA molecule from DNA. In this process the information is transferred from one strand of the DNA to RNA by the enzyme RNA Polymerase. The DNA strand which undergoes this process consists of three parts; promoter, structural gene, and a terminator.
+The DNA strand that synthesizes the RNA is called the template strand and the other strand is the coding strand. The DNA-dependent RNA polymerase binds to the promoter and catalyzes the polymerization in the 3' to 5' direction.
+As it approaches the terminator sequence, it terminates and releases the newly synthesized RNA strand. The newly released RNA strand further undergoes post-transcriptional modifications.
+

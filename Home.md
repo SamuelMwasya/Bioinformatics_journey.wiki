@@ -62,7 +62,7 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 The central dogma of molecular biology illustrates the flow of genetic information in cells, the DNA replication, and coding for the RNA through the transcription process and further RNA codes for the proteins by translation. 
 
 ![Screenshot (29)](https://user-images.githubusercontent.com/108945568/180649994-5bfb782e-09f2-44ec-8954-db40186287e3.png)
-
+![Screenshot (31)](https://user-images.githubusercontent.com/108945568/180651096-0b88aa84-09db-469a-ad95-dcb24d3e3554.png)
 
 #### Central Dogma Steps
 ##### 1. Transcription
@@ -72,7 +72,7 @@ As it approaches the terminator sequence, it terminates and releases the newly s
 
 ![Screenshot (28)](https://user-images.githubusercontent.com/108945568/180649885-42b29b7e-2e78-4a97-bd54-85fea80596cb.png)
 
-![Screenshot (31)](https://user-images.githubusercontent.com/108945568/180651096-0b88aa84-09db-469a-ad95-dcb24d3e3554.png)
+
 
 ##### Stages of Transcription
 a) Initiation

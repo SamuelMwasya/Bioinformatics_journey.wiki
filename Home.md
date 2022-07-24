@@ -65,6 +65,9 @@ The central dogma of molecular biology illustrates the flow of genetic informati
 This is the first step of gene expression that involves the formation of RNA molecule from DNA. In this process the information is transferred from one strand of the DNA to RNA by the enzyme RNA Polymerase. The DNA strand which undergoes this process consists of three parts; promoter, structural gene, and a terminator.
 The DNA strand that synthesizes the RNA is called the template strand and the other strand is the coding strand. The DNA-dependent RNA polymerase binds to the promoter and catalyzes the polymerization in the 3' to 5' direction.
 As it approaches the terminator sequence, it terminates and releases the newly synthesized RNA strand. The newly released RNA strand further undergoes post-transcriptional modifications.
+
+![Screenshot (28)](https://user-images.githubusercontent.com/108945568/180649885-42b29b7e-2e78-4a97-bd54-85fea80596cb.png)
+
 ##### Stages of Transcription
 a) Initiation
 

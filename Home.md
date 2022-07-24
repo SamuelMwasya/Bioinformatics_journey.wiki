@@ -5,6 +5,7 @@ DNA, (deoxyribonucleic acid), is a group of molecules organisms that is responsi
 
 ### Structure of DNA 
 Nucleotides are arranged in two long strands that twist into the shape of a spiral ladder called a double helix, this double-stranded helix is held together by weak hydrogen bonds between purine-pyrimidine nucleotide base pairs: adenine(A) paired with thymine(T), and guanine(G) paired with cytosine(C).
+The DNA molecules are are extremely long and hence without the packaging , they cannot fit into cells. Thus, DNA is tightly coiled to produce formations referred to as chromosomes, (where each chromosome has a single DNA molecule.
 Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
 ![Screenshot (15)](https://user-images.githubusercontent.com/108945568/180640353-d8f59c2b-1549-4d95-a1dd-a49dee12aeeb.png)
 
@@ -12,5 +13,14 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 
 ![Screenshot (13)](https://user-images.githubusercontent.com/108945568/180640247-f2880a93-9617-44ca-a807-fef75dd6265f.png)
 
-##
+### Differences between DNA and RNA
+||DNA (Deoxyribonucleic acid) | RNA (Ribonucleic acid)
+|--|---|---|
+|1.Definition|It is a long polymer. It has a deoxyribose and phosphate backbone having four distinct bases: thymine, adenine, cytosine and guanine.| Is a polymer with a ribose and phosphate backbone with four varying bases: uracil, cytosine, adenine and guanine.| 
+|2. Location | It is located in the nucleus of a cell and in the mitochondria. | It is found in the cytoplasm, nucleus and in the ribosome.|
+|3.Sugar portion | It has 2-deoxyribose. | It has Ribose. |
+|4. Function | The function of DNA is the transmission of genetic information. It acts as a medium for long-term storage. | RNA is critical for the transmission of the genetic code that is necessary for protein creation from the nucleus to the ribosome. |
+|5. Predominant Structure | DNA is a double-stranded molecule that has a long chain of nucleotides. | RNA is a single-stranded molecule which has a shorter chain of nucleotides.|
+|6. Propagation | DNA replicates on its own, it is self-replicating. | RNA does not replicate on its own. It is synthesized from DNA when required. |
+|7. Nitrogenous Bases and Pairing | The base pairing is a follows: G-C (Guanine pairs with Cytosine) A-T (Adenine pairs with Thymine) | The base pairing is as follows: G-C (Guanine pairs with Cytosine) A-U (Adenine pairs with Uracil).| 
 

@@ -14,8 +14,7 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/108945568/180640358-ed7ee589-4f77-467c-8388-19fad31896d6.png)
 
-![Screenshot (13)](https://user-images.githubusercontent.com/108945568/180640247-f2880a93-9617-44ca-a807-fef75dd6265f.png)
-![Screenshot (26)](https://user-images.githubusercontent.com/108945568/180649021-6bf63159-cb61-4995-adc7-d184536b546b.png)
+![Screenshot (13)](https://user-images.githubusercontent.com/108945568/180640247-f2880a93-9617-44ca-a807-fef75dd6265f.png)![Screenshot (26)](https://user-images.githubusercontent.com/108945568/180649021-6bf63159-cb61-4995-adc7-d184536b546b.png)
 
 ### 3. Differences between DNA and RNA
 ||DNA (Deoxyribonucleic acid) | RNA (Ribonucleic acid)

@@ -61,4 +61,28 @@ The central dogma of molecular biology illustrates the flow of genetic informati
 This is the first step of gene expression that involves the formation of RNA molecule from DNA. In this process the information is transferred from one strand of the DNA to RNA by the enzyme RNA Polymerase. The DNA strand which undergoes this process consists of three parts; promoter, structural gene, and a terminator.
 The DNA strand that synthesizes the RNA is called the template strand and the other strand is the coding strand. The DNA-dependent RNA polymerase binds to the promoter and catalyzes the polymerization in the 3' to 5' direction.
 As it approaches the terminator sequence, it terminates and releases the newly synthesized RNA strand. The newly released RNA strand further undergoes post-transcriptional modifications.
+##### Stages of Transcription
+a) Initiation
+RNA polymerase attaches to the DNA molecule and moves along the DNA strand until it recognizes a promoter sequence. These are known as the transcription start sites. 
+The DNA double helix the unwinds exposing all the bases on each of the DNA strands. This acts as a template for a new mRNA strand.
+b) Elongation
+Ribonucleotides are added to the template strand that enables the mRNA growth.
+c) Termination
+RNA polymerase encounters a terminator sequence and the transcription stops. RNA polymerase the releases the DNA template.
+##### RNA Processing
+The transcribed RNA is known as the pre-mRNA. it is processed further to convert it into a mature RNA in the following steps;
+a) Capping
+A methylated guanine cap is added to protect the mRNA. It involves;
+        * Addition of methylated guanine
+        * It occurs at 5' end of the mRNA transcript
+        * It protects the mRNA from degradation
+b) Polyadenylation
+The poly-A tail also protects the mRNA from degradation. It involves:
+       * The endonucleasees cleave the mRNA at a specific sequence.
+       * The enzyme polyA polymerase facilitates the addition of several adenine nucleotides.
+c) Splicing 
+       * The non-coding sequences, i.e, the introns are removed by spliceosome excision.
+       * The coding sequences or the exons join together by ligation.
+Thus several proteins can be made from a single pre-mRNA. A mature mRNA is obtained at the end of the transcription.
+ 
 

@@ -60,6 +60,10 @@ Conditional amino acids are usually not essential, except in times of illness an
 Conditional amino acids include: arginine, cysteine, glutamine, tyrosine, glycine, ornithine, proline, and serine.
 
 You do not need to eat essential and nonessential amino acids at every meal, but getting a balance of them over the whole day is important. A diet based on a single plant item will not be adequate, but we no longer worry about pairing proteins (such as beans with rice) at a single meal. Instead we look at the adequacy of the diet overall throughout the day.
+![Screenshot (40)](https://user-images.githubusercontent.com/108945568/180707400-9fc38a01-4f14-46b5-8912-5e8daa012362.png)
+![Screenshot (41)](https://user-images.githubusercontent.com/108945568/180707727-d6435c43-45d3-4434-a038-9ce00b085044.png)
+![Screenshot (42)](https://user-images.githubusercontent.com/108945568/180707754-9644228e-106a-46e9-b2b6-9a66ef194c6b.png)
+
 
 | Amino acid | Abbreviation | Single letter abbreviation |
 | --- | --- | --- |

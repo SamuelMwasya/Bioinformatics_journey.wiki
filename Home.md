@@ -9,7 +9,8 @@ Nucleotides are arranged in two long strands that twist into the shape of a spir
 The DNA molecules are are extremely long and hence without the packaging , they cannot fit into cells. Thus, DNA is tightly coiled to produce formations referred to as chromosomes, (where each chromosome has a single DNA molecule.
 Among the three components of DNA structure (a base, sugar, and phosphate), sugar is the one which forms the backbone of the DNA molecule.
 
-![Screenshot (27)](https://user-images.githubusercontent.com/108945568/180649282-005e6178-0ea7-4773-8aa3-9dd0a4644832.png)
+![Screenshot (33)](https://user-images.githubusercontent.com/108945568/180703710-25c1224a-2430-4a9f-a8c4-b3f896c4daae.png)
+
 ![Screenshot (15)](https://user-images.githubusercontent.com/108945568/180640353-d8f59c2b-1549-4d95-a1dd-a49dee12aeeb.png)
 
 ![Screenshot (14)](https://user-images.githubusercontent.com/108945568/180640358-ed7ee589-4f77-467c-8388-19fad31896d6.png)
@@ -50,13 +51,8 @@ Among the three components of DNA structure (a base, sugar, and phosphate), suga
 | Tryptophan | Trp | W |
 | Tyrosine | Tyr | Y |
 | Valine | Val | V |
-| Pyrrolysine | Pyl | O |
-| Selenocysteine | Sec | U |
-| Aspartic acid or Asparagine | Asx | B |
-| Glutamic acid or Glutamine | Glx | Z |
-| Any amino acis | Xaa | X |
-| Leucine or Isoleucine | Xle | J |
-| Termination codon | TERM | | 
+
+
 ***
 ### 5. Central dogma of molecular biology
 The central dogma of molecular biology illustrates the flow of genetic information in cells, the DNA replication, and coding for the RNA through the transcription process and further RNA codes for the proteins by translation. 

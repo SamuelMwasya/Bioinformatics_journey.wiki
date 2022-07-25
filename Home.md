@@ -126,7 +126,7 @@ The mRNA enters the smaller subunit which is then held by the tRNA molecules of 
 ##### Genetic code
 Genetic code contains the information of the protein manufactured from RNA. There are basically three nucleotides and four nitrogenous bases, which collectively form a triplet codon that codes for one amino acid 
 
-Therefore, the number of possible amino acids range to 4*4*4= 64 amino acids. There are 20 naturally existing amino acids. The genetic code degenerates since it is one of its properties according to which a few amino acids are coded by more than one codon thus causing them to degenerate.
+Therefore, the number of possible amino acids range to 4\*4\*4= 64 amino acids. There are 20 naturally existing amino acids. The genetic code degenerates since it is one of its properties according to which a few amino acids are coded by more than one codon thus causing them to degenerate.
 ****
 ### 6. What are mutations
 Mutations are changes in the DNA sequence of an organism / induced misspelling of the DNA sequence. 
